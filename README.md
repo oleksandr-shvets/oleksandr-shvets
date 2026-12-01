@@ -2,17 +2,61 @@
 
 **R&D Frontend Engineer | Systems Architect | Independent Researcher**
 
-Exploring distributed systems, democratic governance architectures, invariant verification, and human-centered technologies.
+Exploring distributed systems, relational foundations of physical reality, democratic governance architectures, invariant verification, and human-centered technologies.
 
-## Projects & Research
+## Primary Research Projects
+
+### UARS — Universal Achronous Relational Substrate
+
+Foundational theoretical research into an achronous relational substrate as a possible basis for emergent physical structures.
+
+Investigating whether spacetime, temporal ordering, causality, dimensionality, and physical properties can emerge from invariant relational structures without assuming physical space and time as fundamental primitives.
+
+Research directions include:
+- Relational ontology and structural invariants.
+- Relational Normal Forms (RNF).
+- Emergent causal and temporal structures.
+- Emergent dimensionality and geometry.
+- Mathematical foundations of achronous computational systems.
+
+→ [UARS — Research Repository](https://github.com/oleksandr-shvets/uarst/)
+
+### URG — UARS Relational Gravity
+
+A physical research direction within UARS investigating gravity through relational structures and emergent causal propagation.
+
+Exploring how effective spacetime geometry and gravitational phenomena could arise from an underlying achronous relational substrate.
+
+Research objectives include:
+- Reconstruction of effective spacetime geometry.
+- Relational interpretation of gravitational phenomena.
+- Emergent causal propagation.
+- Mathematical consistency with General Relativity.
+- Identification of potentially distinguishable physical predictions.
+
+**Central research question:** Can gravitational geometry be reconstructed from invariant relational structures rather than assumed as a fundamental property of spacetime?
+
+→ [UARS — Research Repository](https://github.com/oleksandr-shvets/uarst/)
+
+## Projects & Applied Research
 
 ### Democratic Alliance
+
 International democratic cooperation and institutional architecture.
 
-→ https://github.com/democratic-alliance
+Research and development of frameworks for democratic coordination, institutional resilience, and accountable governance.
+
+→ [Democratic Alliance](https://github.com/democratic-alliance)
 
 ### UGODAI — Invariant
-Research and development of Proof of Invariant (PoI), a protocol architecture for structural invariant verification in distributed ledgers.
+
+Research and development of **Proof of Invariant (PoI)**, a protocol architecture for structural invariant verification in distributed ledgers.
+
+Focus areas:
+- Structural invariant verification.
+- Causal DAG-based distributed ledger architecture.
+- Equivocation and double-signing detection.
+- Deterministic ordering and conditional finality.
 
 → [UGODAI / Invariant](https://github.com/ugodai/invariant)
 
@@ -20,6 +64,6 @@ Research and development of Proof of Invariant (PoI), a protocol architecture fo
 
 ---
 
-*Building architectures for verifiable systems, resilient institutions, and a more accountable digital world.*
+*Building architectures for understanding reality, verifying systems, strengthening institutions, and creating a more accountable digital world.*
 
-[![Anurag's github stats](https://github-readme-stats.vercel.app/api?username=oleksandr-shvets)](https://github.com/anuraghazra/github-readme-stats)
+[![GitHub stats](https://github-readme-stats.vercel.app/api?username=oleksandr-shvets)](https://github.com/anuraghazra/github-readme-stats)
