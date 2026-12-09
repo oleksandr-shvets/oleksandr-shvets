@@ -6,7 +6,7 @@ Exploring distributed systems, relational foundations of physical reality, democ
 
 ## Primary Research Projects
 
-### Acheron — Universal Achronous Relational Substrate
+### Acheront — Universal Achronous Relational Substrate ontology
 
 Foundational theoretical research into an achronous relational substrate as a possible basis for emergent physical structures.
 
@@ -19,7 +19,7 @@ Research directions include:
 - Emergent dimensionality and geometry.
 - Mathematical foundations of achronous computational systems.
 
-→ [Acheron — Research Repository](https://github.com/oleksandr-shvets/acheron/)
+→ [Acheront — Research Repository](https://github.com/oleksandr-shvets/acheront/)
 
 ### URG — UARS Relational Gravity
 
