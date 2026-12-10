@@ -62,6 +62,12 @@ Focus areas:
 
 → [Proof of Invariant — Research Paper (PDF)](https://github.com/ugodai/invariant/blob/main/PoI.pdf)
 
+### Comixify — LLM Storytelling Skill
+
+A provider-agnostic LLM skill for transforming ideas, narratives, and source material into comic scripts and storyboards. It provides guidance on story structure, panel composition, and character continuity, with reusable templates and examples. Comixify focuses on storytelling and script development; it does not generate images.
+
+→ [Comixify — Comic Storytelling Skill](https://github.com/oleksandr-shvets/comixify)
+
 ---
 
 *Building architectures for understanding reality, verifying systems, strengthening institutions, and creating a more accountable digital world.*
