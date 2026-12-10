@@ -21,7 +21,7 @@ Research directions include:
 
 → [Acheront — Research Repository](https://github.com/oleksandr-shvets/acheront/)
 
-### URG — UARS Relational Gravity
+### URG — Relational Gravity
 
 A physical research direction within UARS investigating gravity through relational structures and emergent causal propagation.
 
@@ -36,7 +36,7 @@ Research objectives include:
 
 **Central research question:** Can gravitational geometry be reconstructed from invariant relational structures rather than assumed as a fundamental property of spacetime?
 
-→ [UARS — Research Repository](https://github.com/oleksandr-shvets/uarst/)
+→ [URG — Research](https://github.com/oleksandr-shvets/acheront/tree/main/relational-gravity)
 
 ## Projects & Applied Research
 
