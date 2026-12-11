@@ -6,9 +6,9 @@ Exploring distributed systems, relational foundations of physical reality, democ
 
 ## Primary Research Projects
 
-### Acheront — Universal Achronous Relational Substrate ontology
+### Acheront — Universal Atemporal Relational Substrate ontology
 
-Foundational theoretical research into an achronous relational substrate as a possible basis for emergent physical structures.
+Foundational theoretical research into an atemporal relational substrate as a possible basis for emergent physical structures.
 
 Investigating whether spacetime, temporal ordering, causality, dimensionality, and physical properties can emerge from invariant relational structures without assuming physical space and time as fundamental primitives.
 
