@@ -6,7 +6,7 @@ Exploring distributed systems, relational foundations of physical reality, democ
 
 ## Primary Research Projects
 
-### Acheront — Universal Atemporal Relational Substrate ontology
+### Acherontinium — Universal Atemporal Relational Substrate ontology
 
 Foundational theoretical research into an atemporal relational substrate as a possible basis for emergent physical structures.
 
@@ -19,7 +19,7 @@ Research directions include:
 - Emergent dimensionality and geometry.
 - Mathematical foundations of achronous computational systems.
 
-→ [Acheront — Research Repository](https://github.com/oleksandr-shvets/acheront/)
+→ [Acherontinium — Research Repository](https://github.com/oleksandr-shvets/acherontinium/)
 
 ### URG — Relational Gravity
 
@@ -36,7 +36,7 @@ Research objectives include:
 
 **Central research question:** Can gravitational geometry be reconstructed from invariant relational structures rather than assumed as a fundamental property of spacetime?
 
-→ [URG — Research](https://github.com/oleksandr-shvets/acheront/tree/main/relational-gravity)
+→ [URG — Research](https://github.com/oleksandr-shvets/acherontinium/tree/main/relational-gravity)
 
 ## Projects & Applied Research
 
