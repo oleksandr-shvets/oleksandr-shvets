@@ -70,8 +70,8 @@ A provider-agnostic LLM skill for transforming ideas, narratives, and source mat
 
 → [Comixify — Comic Storytelling Skill](https://github.com/oleksandr-shvets/comixify)
 
-![ВелоМатриця 1.1](https://raw.githubusercontent.com/oleksandr-shvets/comixify/main/examples/velomatrix-1.1.jpg)
-![ВелоМатриця 1.2](https://raw.githubusercontent.com/oleksandr-shvets/comixify/main/examples/velomatrix-1.2.jpg)
+[![ВелоМатриця 1.1](https://raw.githubusercontent.com/oleksandr-shvets/comixify/main/examples/velomatrix-1.1.jpg)](https://t.me/hrenoblog/75)        
+[![ВелоМатриця 1.2](https://raw.githubusercontent.com/oleksandr-shvets/comixify/main/examples/velomatrix-1.2.jpg)](https://t.me/hrenoblog/75)
 
 ---
 
