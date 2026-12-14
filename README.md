@@ -4,6 +4,8 @@
 
 Exploring distributed systems, relational foundations of physical reality, democratic governance architectures, invariant verification, and human-centered technologies.
 
+[![GitHub stats](https://github-readme-stats.vercel.app/api?username=oleksandr-shvets)](https://github.com/anuraghazra/github-readme-stats)
+
 ## Primary Research Projects
 
 ### Acherontinium — Universal Atemporal Relational Substrate ontology
@@ -68,8 +70,9 @@ A provider-agnostic LLM skill for transforming ideas, narratives, and source mat
 
 → [Comixify — Comic Storytelling Skill](https://github.com/oleksandr-shvets/comixify)
 
+![ВелоМатриця 1.1](https://raw.githubusercontent.com/oleksandr-shvets/comixify/main/examples/velomatrix-1.1.jpg)
+![ВелоМатриця 1.2](https://raw.githubusercontent.com/oleksandr-shvets/comixify/main/examples/velomatrix-1.2.jpg)
+
 ---
 
 *Building architectures for understanding reality, verifying systems, strengthening institutions, and creating a more accountable digital world.*
-
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=oleksandr-shvets)](https://github.com/anuraghazra/github-readme-stats)
