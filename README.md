@@ -58,7 +58,7 @@ Research and development of frameworks for democratic coordination, institutiona
 
 → [Democratic Alliance](https://github.com/democratic-alliance)
 
-### UGODAI — Invariant
+### UgodAI — Invariant
 
 Research and development of **Proof of Invariant (PoI)**, a protocol architecture for structural invariant verification in distributed ledgers.
 
@@ -68,7 +68,7 @@ Focus areas:
 - Equivocation and double-signing detection.
 - Deterministic ordering and conditional finality.
 
-→ [UGODAI / Invariant](https://github.com/ugodai/invariant)
+→ [UgodAI / Invariant](https://github.com/ugodai/invariant)
 
 → [Proof of Invariant — Research Paper (PDF)](https://github.com/ugodai/invariant/blob/main/PoI.pdf)
 
