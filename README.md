@@ -8,20 +8,13 @@ Exploring distributed systems, relational foundations of physical reality, democ
 
 ## Primary Research Projects
 
-### Acherontinium — Universal Atemporal Relational Substrate ontology
+### StructA
 
-Foundational theoretical research into an atemporal relational substrate as a possible basis for emergent physical structures.
+A framework for Formal Structural Compatibility Analysis.       
+**StructA** goes beyond conventional equivalence checking by combining minimal congruence closure with formal structural admissibility analysis. Its key advantage is the ability to mathematically prove not only that a structure is incompatible with given constraints, but also that no additional merges can resolve the incompatibility.      
+By combining causal consistency contracts, explainable witnesses, cryptographic commitments, and incremental analysis, **StructA** provides a foundation for verifiable structural compatibility analysis in distributed systems, DAG-based ledgers, and data integration.
 
-Investigating whether spacetime, temporal ordering, causality, dimensionality, and physical properties can emerge from invariant relational structures without assuming physical space and time as fundamental primitives.
-
-Research directions include:
-- Relational ontology and structural invariants.
-- Relational Normal Forms (RNF).
-- Emergent causal and temporal structures.
-- Emergent dimensionality and geometry.
-- Mathematical foundations of achronous computational systems.
-
-→ [Acherontinium — Research Repository](https://github.com/oleksandr-shvets/acherontinium/)
+→ [StructA repository](https://github.com/ugodai/structa/)
 
 ### URG — Relational Gravity
 
@@ -39,6 +32,21 @@ Research objectives include:
 **Central research question:** Can gravitational geometry be reconstructed from invariant relational structures rather than assumed as a fundamental property of spacetime?
 
 → [URG — Research](https://github.com/oleksandr-shvets/acherontinium/tree/main/relational-gravity)
+
+### Acherontinium — Universal Atemporal Relational Substrate ontology
+
+Foundational theoretical research into an atemporal relational substrate as a possible basis for emergent physical structures.
+
+Investigating whether spacetime, temporal ordering, causality, dimensionality, and physical properties can emerge from invariant relational structures without assuming physical space and time as fundamental primitives.
+
+Research directions include:
+- Relational ontology and structural invariants.
+- Relational Normal Forms (RNF).
+- Emergent causal and temporal structures.
+- Emergent dimensionality and geometry.
+- Mathematical foundations of achronous computational systems.
+
+→ [Acherontinium — Research Repository](https://github.com/oleksandr-shvets/acherontinium/)
 
 ## Projects & Applied Research
 
