@@ -10,7 +10,7 @@ Exploring distributed systems, relational foundations of physical reality, democ
 
 ### StructA
 
-A framework for Formal Structural Compatibility Analysis.       
+A framework for Formal **Structural** Compatibility **Analysis**.       
 **StructA** goes beyond conventional equivalence checking by combining minimal congruence closure with formal structural admissibility analysis. Its key advantage is the ability to mathematically prove not only that a structure is incompatible with given constraints, but also that no additional merges can resolve the incompatibility.      
 By combining causal consistency contracts, explainable witnesses, cryptographic commitments, and incremental analysis, **StructA** provides a foundation for verifiable structural compatibility analysis in distributed systems, DAG-based ledgers, and data integration.
 
